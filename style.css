@@ -1,0 +1,44 @@
+html {
+  box-sizing: border-box;
+}
+
+body {
+  background-color: black;
+  color: whitesmoke;
+}
+
+#welcome-text {
+  display: flex;
+  align-items: center;
+  align-content: center;
+  width: auto;
+  height: auto;
+  padding: 1rem;
+  border: 1px solid blue;
+}
+
+#container-box {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+#parent-div {
+  margin: 20px;
+  display: grid;
+  grid-template-columns: repeat(3, 100px);
+  padding: 1rem;
+  width: 18rem;
+  height: 18rem;
+  border: 1px solid rgb(95, 4, 122);
+}
+
+.child {
+  width: 5rem;
+  height: 5rem;
+  border: 2px solid rgb(71, 165, 42);
+  cursor: pointer;
+}
+
+
+
